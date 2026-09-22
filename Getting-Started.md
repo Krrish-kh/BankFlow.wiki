@@ -1,6 +1,4 @@
-# Getting Started
-
-This guide is how I set up and verify BankFlow locally.
+This guide is how I set up and verify BankFlow locally
 
 ## Requirements
 
