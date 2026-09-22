@@ -1,5 +1,3 @@
-# Architecture Notes
-
 ## My Design Goal
 
 I designed BankFlow around one principle: money movement should be easy to follow, difficult to misuse, and straightforward to audit. For that reason, I keep account state, policy decisions, operations, transaction records, and storage concerns separate.
