@@ -6,7 +6,7 @@ This guide is how to set up and verify BankFlow locally
 - Git
 - PowerShell, Command Prompt, or a Unix-compatible shell
 
-The core implementation uses the Python standard library. No external package installation is required for the activity test suites.
+The core implementation uses the Python standard library no external package installation is required for the activity test suites.
 
 ## Clone the Repository
 
